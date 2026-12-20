@@ -1,4 +1,4 @@
-FROM docker.io/library/ubuntu:22.04@sha256:0bced47fffa3361afa981854fcabcd4577cd43cebbb808cea2b1f33a3dd7f508
+FROM docker.io/library/ubuntu:22.04@sha256:f8094bc50f643efc04935a4bc01e4050c7e117cfaefc6653c8215aa876f7762f
 ARG VERSION=1:15.0.7-0ubuntu0.22.04.1
 RUN apt-get update
 RUN apt-get -y upgrade
